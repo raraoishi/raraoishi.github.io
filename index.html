@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fourteen Acres Restaurant | Fine Dining & Local Flavours Barnstaple</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fdfbf7; }
+        .font-luxury { font-family: 'Marcellus', serif; }
+        
+        .hero-dining {
+            background: linear-gradient(rgba(27, 38, 28, 0.7), rgba(27, 38, 28, 0.85)), 
+                        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .gold-accent {
+            background-color: #d4af37; /* Warm Gold */
+        }
+
+        .text-gold {
+            color: #d4af37;
+        }
+
+        .border-gold {
+            border-color: #d4af37;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+            box-shadow: 0 20px 25px -5px rgba(212, 175, 55, 0.1);
+        }
+    </style>
+</head>
+<body class="text-stone-800 antialiased">
+
+    <nav class="fixed w-full z-50 bg-[#1b261c]/95 border-b border-stone-800 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 border border-gold rounded-full flex items-center justify-center">
+                    <span class="text-gold font-luxury text-xl font-bold">14</span>
+                </div>
+                <div class="leading-none">
+                    <span class="text-xl font-luxury tracking-widest text-white block">FOURTEEN ACRES</span>
+                    <span class="text-[9px] uppercase tracking-[0.35em] font-bold text-stone-400">Restaurant Ltd</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-12 text-[10px] font-bold uppercase tracking-[0.3em] text-stone-300">
+                <a href="#home" class="hover:text-gold transition">Beranda</a>
+                <a href="#philosophy" class="hover:text-gold transition">Filosofi</a>
+                <a href="#experience" class="hover:text-gold transition">Menu</a>
+                <a href="#contact" class="hover:text-gold transition">Reservasi</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-dining h-screen flex items-center px-8">
+        <div class="max-w-7xl mx-auto w-full relative z-10 text-center">
+            <div class="max-w-3xl mx-auto">
+                <p class="text-gold font-bold tracking-[0.5em] uppercase text-[10px] mb-6">Licensed Restaurant • Barnstaple</p>
+                <h1 class="text-5xl md:text-8xl font-luxury text-white mb-10 leading-tight">
+                    Cita Rasa Otentik <br><span class="italic text-stone-300">Bahan Lokal Segar.</span>
+                </h1>
+                <p class="text-lg text-stone-300 mb-12 leading-relaxed max-w-xl mx-auto font-light">
+                    Fourteen Acres Restaurant Ltd menghadirkan pengalaman kuliner istimewa di Maiden Street, menggabungkan teknik memasak modern dengan bahan pangan terbaik dari Devonshire.
+                </p>
+                <div class="flex flex-col md:flex-row gap-6 justify-center">
+                    <a href="#experience" class="bg-white text-stone-900 px-12 py-4 text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-gold hover:text-white transition duration-500 shadow-xl">
+                        Lihat Menu
+                    </a>
+                    <a href="#contact" class="border border-stone-500 text-white px-12 py-4 text-[10px] font-bold uppercase tracking-[0.3em] hover:bg-white hover:text-stone-900 transition duration-500">
+                        Pesan Meja
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="philosophy" class="py-32 px-8 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-24">
+            <div class="md:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?q=80&w=2070&auto=format&fit=crop" alt="Chef Crafting Food" class="rounded shadow-2xl grayscale">
+                <div class="absolute inset-0 bg-[#1b261c]/10 mix-blend-multiply rounded"></div>
+            </div>
+            <div class="md:w-1/2">
+                <h2 class="text-4xl md:text-5xl font-luxury text-stone-900 mb-8">Dari Alam <br>ke Piring Anda.</h2>
+                <p class="text-stone-500 mb-8 leading-relaxed font-light text-lg">Kami percaya bahwa makanan terbaik lahir dari rasa hormat terhadap bahan bakunya. Di Fourteen Acres, setiap hidangan dikurasi menggunakan hasil bumi dan daging pilihan yang dipasok langsung oleh peternak dan petani lokal di sekitar Devon Utara.</p>
+                
+                <div class="border-l-2 border-gold pl-8 space-y-6">
+                    <div>
+                        <p class="text-[10px] text-stone-400 uppercase tracking-widest font-bold mb-1">Licensed Culinary Experience</p>
+                        <p class="text-sm font-light text-stone-600">Menyediakan pilihan *wine* dan minuman premium yang dipadukan secara sempurna dengan menu musiman kami.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-32 px-8 bg-[#f5f2eb]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-3xl md:text-5xl font-luxury text-stone-900 mb-6 italic">Pengalaman Kuliner</h2>
+                <div class="w-20 h-px bg-gold mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-white p-12 border border-stone-200/60 menu-card transition duration-500">
+                    <span class="text-gold font-luxury text-sm block mb-4">[ 01 ]</span>
+                    <h4 class="text-xl font-luxury text-stone-900 mb-4 uppercase tracking-widest">Seasonal Starters</h4>
+                    <p class="text-stone-500 text-sm leading-relaxed font-light">Hidangan pembuka ringan yang berganti mengikuti musim, dirancang untuk mempersiapkan lidah Anda menyambut hidangan utama.</p>
+                </div>
+                <div class="bg-white p-12 border border-stone-200/60 menu-card transition duration-500">
+                    <span class="text-gold font-luxury text-sm block mb-4">[ 02 ]</span>
+                    <h4 class="text-xl font-luxury text-stone-900 mb-4 uppercase tracking-widest">Devonshire Mains</h4>
+                    <p class="text-stone-500 text-sm leading-relaxed font-light">Potongan daging sapi dan domba lokal panggang premium, disajikan bersama sayuran organik segar kaya rasa.</p>
+                </div>
+                <div class="bg-white p-12 border border-stone-200/60 menu-card transition duration-500">
+                    <span class="text-gold font-luxury text-sm block mb-4">[ 03 ]</span>
+                    <h4 class="text-xl font-luxury text-stone-900 mb-4 uppercase tracking-widest">Artisanal Desserts</h4>
+                    <p class="text-stone-500 text-sm leading-relaxed font-light">Sajian penutup manis buatan tangan para koki pastri kami, memadukan krim Devon tradisional dengan sentuhan rasa modern.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-[#1b261c] text-stone-400 py-32 px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-luxury text-white mb-8 uppercase tracking-widest">Reservasi Meja Anda</h2>
+            <p class="text-stone-400 mb-20 font-light max-w-xl mx-auto leading-relaxed italic">"Suasana hangat di Maiden Street menanti kehadiran Anda. Amankan tempat Anda untuk makan malam yang tak terlupakan."</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 text-left mb-24">
+                <div class="p-12 border border-stone-800 bg-stone-900/40">
+                    <p class="text-gold text-[10px] uppercase tracking-widest mb-6 font-bold">Lokasi Restoran</p>
+                    <p class="text-stone-200 font-luxury text-xl italic leading-relaxed">14 Maiden Street, Barnstaple, EX31 1HA, United Kingdom</p>
+                </div>
+                <div class="p-12 border border-stone-800 bg-stone-900/40 flex flex-col justify-center">
+                    <p class="text-gold text-[10px] uppercase tracking-widest mb-6 font-bold">Hubungi Kami</p>
+                    <p class="text-stone-200 font-bold text-lg font-luxury">dine@fourteenacres.co.uk</p>
+                    <p class="text-xs text-stone-500 mt-2">SIC Code: 56101 — Licensed Dining</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col items-center pt-20 border-t border-stone-800 gap-10">
+                <div class="flex items-center gap-4">
+                    <div class="w-8 h-8 border border-gold rounded-full flex items-center justify-center">
+                        <span class="text-gold text-xs font-luxury">14</span>
+                    </div>
+                    <span class="text-xs font-bold tracking-[0.5em] uppercase text-stone-500 leading-none">Fourteen Acres Restaurant</span>
+                </div>
+                <p class="text-[9px] text-stone-600 uppercase tracking-[0.5em] font-bold">
+                    &copy; 2026 Fourteen Acres Restaurant Ltd. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
